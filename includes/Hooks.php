@@ -191,7 +191,7 @@ class Hooks implements
 
 	/**
 	 * Expose the value of $wgDefaultTheme as a JavaScript globals so that site/user
-	 * JS can use mw.config.get( 'wgDefaultTheme' ) to read its value.
+	 * JS can use mw.config.get( 'wgDefaultThemes' ) to read its value.
 	 *
 	 * @param array &$vars Pre-existing JavaScript global variables
 	 * @param string $skin
@@ -199,7 +199,9 @@ class Hooks implements
 	 * @return void This hook must not abort, it must return no value
 	 */
 	public function onResourceLoaderGetConfigVars( &$vars, $skin, $config ): void {
-		$vars['wgDefaultTheme'] = $config->get( 'DefaultTheme' );
+		$fallbackTheme = 'default';
+		$defaultTheme = Theme::getDefaultTheme( $skin, $fallbackTheme );
+		$vars['wgDefaultTheme'] = $defaultTheme;
 	}
 
 	/**

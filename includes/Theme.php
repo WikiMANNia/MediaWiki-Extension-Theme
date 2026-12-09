@@ -82,7 +82,10 @@ class Theme {
 				? $config->get( 'DefaultThemes' )
 				: [];
 
-		if ( is_array( $defaultThemes ) && is_string( $defaultThemes[$ourSkin] ) ) {
+		if ( is_array( $defaultThemes ) &&
+			isset( $defaultThemes[$ourSkin] ) &&
+			is_string( $defaultThemes[$ourSkin] )
+		) {
 			$defaultTheme = $defaultThemes[$ourSkin];
 		}
 		elseif ( is_string( $defaultThemes ) ) {

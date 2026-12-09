@@ -9,7 +9,7 @@ use MediaWiki\Hook\OutputPageBodyAttributesHook;
  * Compatibility note:
  * The hook interfaces were moved to MediaWiki\Output\Hook in MW 1.42.
  * The old MediaWiki\Hook names remain available as deprecated aliases.
- * Tested with MW 1.35, 1.39, 1.43, 1.45 and 1.47.0-alpha.
+ * Tested with MW 1.35, 1.39, 1.43, 1.45 and 1.47.0.
  * Keep the old imports until the aliases are removed from MediaWiki core.
  *
  * - use MediaWiki\Output\Hook\BeforePageDisplayHook;
@@ -189,7 +189,7 @@ class Hooks implements
 
 	/**
 	 * Expose the value of $wgDefaultTheme as a JavaScript globals so that site/user
-	 * JS can use mw.config.get( 'wgDefaultTheme' ) to read its value.
+	 * JS can use mw.config.get( 'wgDefaultThemes' ) to read its value.
 	 *
 	 * @param array &$vars Pre-existing JavaScript global variables
 	 * @param string $skin
@@ -197,7 +197,9 @@ class Hooks implements
 	 * @return void This hook must not abort, it must return no value
 	 */
 	public function onResourceLoaderGetConfigVars( &$vars, $skin, $config ): void {
-		$vars['wgDefaultTheme'] = $config->get( 'DefaultTheme' );
+		$fallbackTheme = 'default';
+		$defaultTheme = Theme::getDefaultTheme( $skin, $fallbackTheme );
+		$vars['wgDefaultTheme'] = $defaultTheme;
 	}
 
 	/**

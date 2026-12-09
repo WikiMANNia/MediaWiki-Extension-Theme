@@ -1,10 +1,10 @@
 # Theme
 
-Die Pflege dieses Forks der MediaWiki-Erweiterung [Theme](https://wikimannia.org/mediawiki.org/Extension-Theme_(Fork).html) wird von WikiMANNia verwaltet.
+Die Pflege dieses Forks der MediaWiki-Erweiterung [Theme](https://wikimannia.org/mediawiki.org/Extension-Theme/de.html) wird von WikiMANNia verwaltet.
 
 The maintenance of this fork of the MediaWiki extension [Theme](https://wikimannia.org/mediawiki.org/Extension-Theme_(Fork).html) is managed by WikiMANNia.
 
-El mantenimiento de esta bifurcación de la extensión de MediaWiki [Theme](https://wikimannia.org/mediawiki.org/Extension-Theme_(Fork).html) está gestionado por WikiMANNia.
+El mantenimiento de esta bifurcación de la extensión de MediaWiki [Theme](https://wikimannia.org/mediawiki.org/Extension-Theme/es.html) está gestionado por WikiMANNia.
 
 ## Description
 

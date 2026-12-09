@@ -146,10 +146,8 @@ body #p-personal a.new:visited {
 	color: #a28b56;
 }
 
-@media screen {
-  .mw-heading, h1, h2, h3, h4, h5, h6 {
-    color: #fff;
-  }
+.mw-heading, h1, h2, h3, h4, h5, h6 {
+	color: #fff;
 }
 
 /* Structural Elements */
@@ -384,10 +382,10 @@ pre,
 /* Categories */
 body .catlinks {
 	background-color: #000060;
-    border: 1px solid #aaa;
-    margin-top: 1em;
-    padding: 5px;
-    clear: both;
+	border: 1px solid #aaa;
+	margin-top: 1em;
+	padding: 5px;
+	clear: both;
 }
 
 /* Table of Contents */
@@ -396,7 +394,7 @@ body .toc,
 body .mw-warning,
 body .toccolours {
 	background-color: #000070;
-    border: 1px solid #aaa;
+	border: 1px solid #aaa;
 }
 
 /* Numbers like 1.2, 2.5, etc. in the ToC */
@@ -882,86 +880,159 @@ div.view-poll-navigation h2 {
 	color: #818895;
 }
 
-@media screen {
-  .oo-ui-tabSelectWidget-framed {
-    background-color: #cacaf7 !important; /* original: #eee */
-    box-shadow: none;
-  }
-  .oo-ui-tabSelectWidget-framed .oo-ui-tabOptionWidget.oo-ui-widget-enabled.oo-ui-optionWidget-selected {
-    background-color: #000060 !important; /* original: #fff */
-    color: #fff; /* original: #000 */
-  }
-  .oo-ui-panelLayout-framed {
-    background-color: #d3d3d3 !important; /* original: #fff */
-    color: #000; /* original: #000 */
-  }
-  .oo-ui-fieldsetLayout.oo-ui-labelElement {
-    color: #000; /* original: #000 */
-  }
-  .oo-ui-fieldsetLayout.oo-ui-labelElement > .oo-ui-fieldsetLayout-header {
-    color: #fff; /* original: #000 */
-  }
-  .oo-ui-tabSelectWidget-framed:hover .oo-ui-tabOptionWidget.oo-ui-widget-enabled.oo-ui-optionWidget-selected:hover {
-    color: #cacaf7; /* original: #fff */
-  }
+.oo-ui-tabSelectWidget-framed {
+	background-color: #cacaf7 !important; /* original: #eee */
+	box-shadow: none;
+}
+.oo-ui-tabSelectWidget-framed .oo-ui-tabOptionWidget.oo-ui-widget-enabled.oo-ui-optionWidget-selected {
+	background-color: #000060 !important; /* original: #fff */
+	color: #fff; /* original: #000 */
+}
+.oo-ui-panelLayout-framed {
+	background-color: #d3d3d3 !important; /* original: #fff */
+	color: #000; /* original: #000 */
+}
+.oo-ui-fieldsetLayout.oo-ui-labelElement {
+	color: #000; /* original: #000 */
+}
+.oo-ui-fieldsetLayout.oo-ui-labelElement > .oo-ui-fieldsetLayout-header {
+	color: #fff; /* original: #000 */
+}
+.oo-ui-tabSelectWidget-framed:hover .oo-ui-tabOptionWidget.oo-ui-widget-enabled.oo-ui-optionWidget-selected:hover {
+	color: #cacaf7; /* original: #fff */
 }
 
-.infobox {
-  border: none; /* original: 1px solid #a2a9b1 */
-  background-color: #fff; /* original: #f8f9fa */
-  color: #000; /* original: #000 */
-}
-@media screen {
-  .wikitable {
+.wikitable {
 	background: #fff;
 	border: 1px #aaa solid;
 	border-collapse: collapse;
 	margin: 1em 1em 1em 0;
-  }
 }
-@media screen {
-  .wikitable > tr > th,
-  .wikitable > * > tr > th {
-    background-color: #fff !important; /* original: #eaecf0 */
+.wikitable > tr > th,
+.wikitable > * > tr > th {
+	background-color: #fff !important; /* original: #eaecf0 */
 	font-weight: bold;
-    text-align: center;
-  }
+	text-align: center;
 }
-@media screen {
-  .wikitable > tr > th,
-  .wikitable > tr > td,
-  .wikitable > * > tr > th,
-  .wikitable > * > tr > td {
-    border: 1px solid #aaa; /* original: #aaa */
-    padding: 0.2em 0.3em;
-  }
+.wikitable > tr > th,
+.wikitable > tr > td,
+.wikitable > * > tr > th,
+.wikitable > * > tr > td {
+	border: 1px solid #aaa; /* original: #aaa */
+	padding: 0.2em 0.3em;
 }
-@media screen {
-  .wikitable > tr > td,
-  .wikitable > * > tr > td {
-    color: #000 !important; /* original: #000 */
-  }
+.wikitable > tr > td,
+.wikitable > * > tr > td {
+	color: #000 !important; /* original: #000 */
 }
-@media screen {
-  table.wikitable,
-  table.mw_metadata {
-    margin: 1em 1em 1em 0;
-    border: 1px #aaa solid;
-    background-color: white;
-    border-collapse: collapse;
-  }
+table.wikitable,
+table.mw_metadata {
+	margin: 1em 1em 1em 0;
+	border: 1px #aaa solid;
+	background-color: white;
+	border-collapse: collapse;
 }
-@media screen {
-  table.wikitable > caption {
+table.wikitable > caption {
 	font-weight: bold;
-  }
 }
-@media screen {
-  .wikitable,
-  .thumb,
-  img {
+.wikitable,
+.thumb,
+img {
 	page-break-inside:avoid
-  }
+}
+
+/* Portals and Main page */
+.infobox {
+	border: none; /* original: 1px solid #a2a9b1 */
+	background-color: #fff; /* original: #f8f9fa */
+	color: #000; /* original: #000 */
+}
+
+.wm-infobox {
+clear: none;
+empty-cells:collapse;
+float: right;
+font-size: 1.0em;
+line-height: 1.6em;
+margin: 0 0 1em 1em;
+padding: 0;
+vertical-align: top;
+width: 25em;
+}
+.wm-infobox th {
+padding-left: .5em;
+text-align: left;
+}
+.wm-infobox-title {
+background: #000060;
+border-spacing: 1px;
+color: #fff;
+font-size: 1.1em;
+font-weight: bold;
+line-height: 1.5em;
+padding: .1em;
+text-align: center;
+}
+.wm-infobox-moreinfo {
+background-color: transparent;
+border: 1px solid #fabd23;
+color: #fff;
+text-align: center;
+}
+.wm-infobox-image {
+padding: 1em 0;
+text-align: center;
+}
+.wm-infobox-film-section {
+background-color: #336699; 
+color: #DFF7FF;
+border-top: 1px solid #B1B9C9;
+padding: 4px;
+text-align: center;
+}
+.wm-infobox-film-title {
+background-color: #EDEDFC;
+padding: 0px 4px 0px 5px;
+}
+.wm-infobox-film-key {
+background-color:#F6F6F6;
+padding:0px 5px 0px 5px;
+}
+.wm-infobox-clear {
+clear: none;
+}
+
+@media screen and (max-width:640px) {
+.wm-infobox-clear {
+clear: both;
+}
+}
+
+.wikitable {
+background-color: #cacaf7;
+border: 2px solid #000060;
+border-collapse: collapse;
+margin:1em 0 1em 1em;
+empty-cells:show
+}
+
+.mw-message-box-error {
+  background-color: #fabd23;
+  border: 1px solid #f00;
+  color: #f00;
+}
+.mw-message-box-success {
+  background-color: #000060;
+  border: 1px solid #0f0;
+  color: #0f0;
+}
+input {
+  background-color: #cacaf7;
+  border-color: #000060;
+  color: #000060;
+}
+legend {
+	background-color: #000060;
 }
 
 /** other */

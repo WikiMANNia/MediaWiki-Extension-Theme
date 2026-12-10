@@ -77,7 +77,7 @@ Deshabilitar la selección de temas en la configuración de usuario:
 
 ## Compatibility
 
-This extension has been tested with MediaWiki versions `1.35.14`, `1.39.17`, `1.43.9`, `1.45.4`, and `1.47.0-alpha`.
+This extension has been tested with MediaWiki versions `1.39.17`, `1.43.13`, `1.45.8`, and `1.47.0`.
 
 ## Version history
 

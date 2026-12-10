@@ -2,20 +2,30 @@
 
 namespace MediaWiki\Extension\Theme;
 
-use MediaWiki\Hook\BeforePageDisplayHook;
-use MediaWiki\Hook\OutputPageBodyAttributesHook;
-
 /**
  * Compatibility note:
  * The hook interfaces were moved to MediaWiki\Output\Hook in MW 1.42.
- * The old MediaWiki\Hook names remain available as deprecated aliases.
- * Tested with MW 1.35, 1.39, 1.43, 1.45 and 1.47.0.
- * Keep the old imports until the aliases are removed from MediaWiki core.
- *
- * - use MediaWiki\Output\Hook\BeforePageDisplayHook;
- * - use MediaWiki\Output\Hook\OutputPageBodyAttributesHook;
-*/
+ */
 
+if ( interface_exists( \MediaWiki\Hook\BeforePageDisplayHook::class )
+    && !interface_exists( 'MediaWiki\\Output\\Hook\\BeforePageDisplayHook', false )
+) {
+    class_alias(
+        \MediaWiki\Hook\BeforePageDisplayHook::class,
+        'MediaWiki\\Output\\Hook\\BeforePageDisplayHook'
+    );
+}
+if ( interface_exists( \MediaWiki\Hook\OutputPageBodyAttributesHook::class )
+    && !interface_exists( 'MediaWiki\\Output\\Hook\\OutputPageBodyAttributesHook', false )
+) {
+    class_alias(
+        \MediaWiki\Hook\OutputPageBodyAttributesHook::class,
+        'MediaWiki\\Output\\Hook\\OutputPageBodyAttributesHook'
+    );
+}
+
+use MediaWiki\Output\Hook\BeforePageDisplayHook;
+use MediaWiki\Output\Hook\OutputPageBodyAttributesHook;
 use MediaWiki\Preferences\Hook\GetPreferencesHook;
 use MediaWiki\ResourceLoader\Hook\ResourceLoaderGetConfigVarsHook;
 
